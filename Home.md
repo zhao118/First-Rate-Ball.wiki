@@ -7,6 +7,9 @@ Application function introduction:
 
 3. The third major feature is the recording tool. You can record all your stories, and you can add and upload multiple photos.
 
+Download:
+App store
+
 Help:
 If you have any help, please email 653919765@qq.com
 
